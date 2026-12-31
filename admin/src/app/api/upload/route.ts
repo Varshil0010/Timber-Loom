@@ -5,6 +5,7 @@ import { NextResponse } from 'next/server';
 import { currentAdmin } from '@/lib/auth';
 import { sameOrigin } from '@/lib/request-security';
 import { saveCategoryHomeImage } from '@/lib/dashboard';
+import { logEvent } from '@/lib/logger';
 
 const maxBytes = 5 * 1024 * 1024;
 const imageTypes: Record<string, { ext: string; magic: (bytes: Buffer) => boolean }> = {
@@ -27,9 +28,20 @@ export async function POST(request: Request) {
   const data = Buffer.from(await file.arrayBuffer()); if (!rule.magic(data)) return NextResponse.json({ error: 'Image contents do not match the selected file type.' }, { status: 400 });
   const imageFolder = categoryId === null ? 'products' : 'categories';
   const mediaRoot = resolve(process.cwd(), '..', process.env.MEDIA_ROOT ?? '../timber-loom-media');
-  const directory = resolve(mediaRoot, 'images', imageFolder, 'admin'); await mkdir(directory, { recursive: true });
-  const filename = `${randomUUID()}.${rule.ext}`; await writeFile(resolve(directory, filename), data, { flag: 'wx' });
-  const imageRef = `/media/images/${imageFolder}/admin/${filename}`;
-  if (categoryId !== null && !await saveCategoryHomeImage(categoryId, imageRef)) return NextResponse.json({ error: 'Category not found.' }, { status: 404 });
-  return NextResponse.json({ imageRef }, { status: 201 });
+  const directory = resolve(mediaRoot, 'images', imageFolder, 'admin');
+  try {
+    await mkdir(directory, { recursive: true });
+    const filename = `${randomUUID()}.${rule.ext}`;
+    await writeFile(resolve(directory, filename), data, { flag: 'wx' });
+    const imageRef = `/media/images/${imageFolder}/admin/${filename}`;
+    if (categoryId !== null && !await saveCategoryHomeImage(categoryId, imageRef)) {
+      await logEvent('warn', 'image_upload_failed', 'Category was not found');
+      return NextResponse.json({ error: 'Category not found.' }, { status: 404 });
+    }
+    await logEvent('info', 'image_uploaded');
+    return NextResponse.json({ imageRef }, { status: 201 });
+  } catch (error) {
+    await logEvent('error', 'image_upload_failed', error);
+    return NextResponse.json({ error: 'Image upload failed.' }, { status: 500 });
+  }
 }

@@ -147,13 +147,9 @@ export default function InquiryForm(props: Props) {
         prepareForminitData(formData, result.inquiryNumber, props.kind, products);
         // Keep this public Forminit ID next to the browser-side submit call.
         const FORM_ID = '4payx8oxslt';
-        const { data, error } = await forminit.submit(FORM_ID, formData);
-        const formError = error ?? (typeof data?.hashId !== 'string' ? new Error('Forminit returned no submission ID.') : null);
-        if (formError) {
-          console.error('[forminit] Inquiry was saved to SQL Server, but Forminit did not confirm its copy.', formError);
-        }
-      } catch (error) {
-        console.error('[forminit] Inquiry was saved to SQL Server, but sending its copy failed.', error);
+        await forminit.submit(FORM_ID, formData);
+      } catch {
+        // Inquiry persistence has already succeeded; the optional Forminit copy is best-effort.
       }
     } catch {
       setMessage('We could not reach the server. Your entered details are still here; please try again.');

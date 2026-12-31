@@ -12,6 +12,7 @@ import 'server-only';
 import { cache } from 'react';
 import { DB_AVAILABLE, getPool } from '@/lib/db';
 import type { NavItem, CategoryRow, CategoryTile } from '@/lib/types';
+import { logEvent } from '@/lib/logger';
 
 import rawCategories from '@/data/categories.json';
 
@@ -67,7 +68,7 @@ export const getCategoryTree = cache(async (): Promise<NavItem[]> => {
         return (result.recordset as CategoryRow[]).map(rowToNavItem);
       }
     } catch (err) {
-      console.error('[queries] Categories DB read failed.', err);
+      await logEvent('error', 'category_database_read_failed', err);
       throw err;
     }
   }
@@ -106,7 +107,7 @@ export const getCategoryTiles = cache(async (): Promise<CategoryTile[]> => {
           };
         });
       } catch (error) {
-        console.error('[queries] Home categories DB read failed.', error);
+        await logEvent('error', 'home_categories_database_read_failed', error);
         throw error;
       }
     }

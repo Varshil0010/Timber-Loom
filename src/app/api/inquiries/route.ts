@@ -2,6 +2,7 @@ import { randomUUID } from 'node:crypto';
 
 import { DB_AVAILABLE, getPool } from '@/lib/db';
 import { currentCustomer } from '@/lib/customer-auth';
+import { logEvent } from '@/lib/logger';
 
 type InquiryType = 'single' | 'list';
 type Field = 'quantity' | 'name' | 'email' | 'contactNumber' | 'comments' | 'items';
@@ -100,7 +101,7 @@ export async function POST(request: Request) {
   try {
     pool = await getPool();
   } catch (error) {
-    console.error('[inquiries] SQL Server connection failed.', error);
+    await logEvent('error', 'inquiry_database_connection_failed', error);
     return Response.json({ error: 'Inquiry saving is unavailable right now. Your details are still on this page.' }, { status: 503 });
   }
   if (!pool) return Response.json({ error: 'Inquiry saving is unavailable until SQL Server is connected. Your details are still on this page.' }, { status: 503 });
@@ -140,10 +141,11 @@ export async function POST(request: Request) {
     }
 
     await transaction.commit();
+    await logEvent('info', 'inquiry_saved');
     return Response.json({ inquiryNumber }, { status: 201 });
   } catch (error) {
     try { await transaction.rollback(); } catch { /* A commit may have closed the transaction already. */ }
-    console.error('[inquiries] Could not save inquiry.', error);
+    await logEvent('error', 'inquiry_save_failed', error);
     return Response.json({ error: 'We could not save your inquiry. Your details are still on this page.' }, { status: 500 });
   }
 }

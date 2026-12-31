@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { currentAdmin } from '@/lib/auth';
 import { sameOrigin } from '@/lib/request-security';
 import { createProduct, type ProductInput } from '@/lib/products';
+import { logEvent } from '@/lib/logger';
 
 function parseProduct(body: unknown): ProductInput | null {
   if (typeof body !== 'object' || body === null) return null;
@@ -22,6 +23,12 @@ export async function POST(request: Request) {
   if (!await currentAdmin()) return NextResponse.json({ error: 'Sign in to continue.' }, { status: 401 });
   let body: unknown; try { body = await request.json(); } catch { return NextResponse.json({ error: 'Invalid product data.' }, { status: 400 }); }
   const input = parseProduct(body); if (!input) return NextResponse.json({ error: 'Invalid product data.' }, { status: 400 });
-  try { return NextResponse.json({ id: await createProduct(input) }, { status: 201 }); }
-  catch (error) { return NextResponse.json({ error: error instanceof Error ? error.message : 'Could not create product.' }, { status: 400 }); }
+  try {
+    const id = await createProduct(input);
+    await logEvent('info', 'product_added');
+    return NextResponse.json({ id }, { status: 201 });
+  } catch (error) {
+    await logEvent('error', 'product_add_failed', error);
+    return NextResponse.json({ error: error instanceof Error ? error.message : 'Could not create product.' }, { status: 400 });
+  }
 }

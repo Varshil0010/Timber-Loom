@@ -5,6 +5,7 @@
  */
 import 'server-only';
 import type { ConnectionPool } from 'mssql';
+import { logEvent } from '@/lib/logger';
 
 export const DB_AVAILABLE = process.env.DB_AVAILABLE === 'true';
 
@@ -35,7 +36,7 @@ export async function getPool(): Promise<ConnectionPool | null> {
   } catch (err) {
     // Do not hide a configured database failure behind sample JSON data.
     _dbDisabled = true;
-    console.error('[db] SQL Server connection failed.', err);
+    await logEvent('error', 'database_connection_failed', err);
     throw err;
   }
 }
