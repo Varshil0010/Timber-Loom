@@ -1,4 +1,4 @@
-import 'server-only';
+﻿import 'server-only';
 import { getPool } from '@/lib/db';
 
 export interface ProductInput {
@@ -149,20 +149,20 @@ function slugify(title: string): string {
 
 function validate(input: ProductInput): string | null {
   if (!input.title.trim() || input.title.length > 220) return 'Title is required and must be at most 220 characters.';
-  if (!/^[A-Za-z0-9][A-Za-z0-9._-]{1,59}$/.test(input.sku)) return 'SKU must be 2–60 letters, numbers, dots, underscores, or hyphens.';
+  if (!/^[A-Za-z0-9][A-Za-z0-9._-]{1,59}$/.test(input.sku)) return 'SKU must be 2â€“60 letters, numbers, dots, underscores, or hyphens.';
   if (!Number.isFinite(input.price) || input.price <= 0 || input.price > 99_999_999) return 'Enter a valid price greater than zero.';
   if (input.salePrice !== null && (!Number.isFinite(input.salePrice) || input.salePrice < 0 || input.salePrice > input.price)) return 'Sale price must be between zero and the regular price.';
   if (!Number.isSafeInteger(input.stock) || input.stock < 0 || input.stock > 2_147_483_647) return 'Enter a valid stock quantity.';
   if (!Number.isSafeInteger(input.categoryId) || input.categoryId < 1) return 'Choose a main category.';
   if (input.primarySubcategoryId !== undefined && input.primarySubcategoryId !== null && (!Number.isSafeInteger(input.primarySubcategoryId) || input.primarySubcategoryId < 1)) return 'Choose a valid subcategory.';
   for (const value of [input.brand, input.color, input.productType]) if (!value.trim() || value.length > 80) return 'Brand, color, and product type are required and limited to 80 characters.';
-  if (!input.imageRef.startsWith('/images/') || input.imageRef.includes('..') || input.imageRef.length > 260) return 'Choose a valid local image path.';
-  if (!Array.isArray(input.imageRefs) || input.imageRefs.length < 1 || input.imageRefs.length > 8 || !input.imageRefs.every(path => typeof path === 'string' && path.startsWith('/images/') && !path.includes('..') && path.length <= 260) || new Set(input.imageRefs).size !== input.imageRefs.length || !input.imageRefs.includes(input.imageRef)) return 'Choose between 1 and 8 unique local product images, including the main image.';
+  if ((!input.imageRef.startsWith('/images/') && !input.imageRef.startsWith('/media/')) || input.imageRef.includes('..') || input.imageRef.length > 260) return 'Choose a valid local image path.';
+  if (!Array.isArray(input.imageRefs) || input.imageRefs.length < 1 || input.imageRefs.length > 8 || !input.imageRefs.every(path => typeof path === 'string' && (path.startsWith('/images/') || path.startsWith('/media/')) && !path.includes('..') && path.length <= 260) || new Set(input.imageRefs).size !== input.imageRefs.length || !input.imageRefs.includes(input.imageRef)) return 'Choose between 1 and 8 unique local product images, including the main image.';
   if (input.description.length > 10_000) return 'Description must be 10,000 characters or fewer.';
   return null;
 }
 
-async function saveProductImages(transaction: import('mssql/msnodesqlv8').ITransaction, productId: number, mainImageRef: string, imageRefs: string[]) {
+async function saveProductImages(transaction: import('mssql').Transaction, productId: number, mainImageRef: string, imageRefs: string[]) {
   await transaction.request().input('productId', productId).query('DELETE FROM dbo.ProductImages WHERE productId=@productId');
   const galleryImages = imageRefs.filter(imageRef => imageRef !== mainImageRef);
   for (const [sortOrder, imagePath] of galleryImages.entries()) {
@@ -172,7 +172,7 @@ async function saveProductImages(transaction: import('mssql/msnodesqlv8').ITrans
   }
 }
 
-async function saveCategoryLinks(transaction: import('mssql/msnodesqlv8').ITransaction, productId: number, mainCategoryId: number, extraCategoryIds: number[], sameMainOnly = false) {
+async function saveCategoryLinks(transaction: import('mssql').Transaction, productId: number, mainCategoryId: number, extraCategoryIds: number[], sameMainOnly = false) {
   const extras = [...new Set(extraCategoryIds)].filter(id => id !== mainCategoryId);
   const main = await transaction.request().input('categoryId', mainCategoryId).query('SELECT id FROM dbo.Categories WHERE id=@categoryId AND parentId IS NULL AND isVisible=1');
   if (!main.recordset.length) throw new Error('Choose an available top-level main category.');

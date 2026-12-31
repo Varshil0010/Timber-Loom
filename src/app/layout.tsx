@@ -13,6 +13,8 @@ import { getCategoryTree } from "@/lib/queries/categories";
 import { connection } from "next/server";
 import { Suspense, type ReactNode } from "react";
 
+export const instant = false;
+
 export const metadata: Metadata = {
   title: {
     default: "Timber & Loom — Furniture made for everyday living",

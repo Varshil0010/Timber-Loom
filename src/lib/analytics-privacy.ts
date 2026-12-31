@@ -1,6 +1,6 @@
 import 'server-only';
 import { createHash } from 'node:crypto';
-import type { IPool } from 'mssql/msnodesqlv8';
+import type { ConnectionPool } from 'mssql';
 
 const botPattern = /bot|crawler|spider|slurp|headless|lighthouse|pagespeed|wget|curl\//i;
 
@@ -17,7 +17,7 @@ function cookieValue(request: Request, name: string): string | null {
   try { return decodeURIComponent(match.slice(name.length + 1)); } catch { return null; }
 }
 
-export async function shouldIgnoreStoreAnalyticsRequest(request: Request, pool: IPool): Promise<boolean> {
+export async function shouldIgnoreStoreAnalyticsRequest(request: Request, pool: ConnectionPool): Promise<boolean> {
   if (!sameOrigin(request) || botPattern.test(request.headers.get('user-agent') ?? '')) return true;
   const token = cookieValue(request, 'tl_admin_session');
   if (!token) return false;

@@ -26,9 +26,10 @@ export async function POST(request: Request) {
   const rule = imageTypes[file.type]; if (!rule) return NextResponse.json({ error: 'Use a JPEG, PNG, or WebP image.' }, { status: 400 });
   const data = Buffer.from(await file.arrayBuffer()); if (!rule.magic(data)) return NextResponse.json({ error: 'Image contents do not match the selected file type.' }, { status: 400 });
   const imageFolder = categoryId === null ? 'products' : 'categories';
-  const directory = resolve(process.cwd(), '..', 'public', 'images', imageFolder, 'admin'); await mkdir(directory, { recursive: true });
+  const mediaRoot = resolve(process.cwd(), '..', process.env.MEDIA_ROOT ?? '../timber-loom-media');
+  const directory = resolve(mediaRoot, 'images', imageFolder, 'admin'); await mkdir(directory, { recursive: true });
   const filename = `${randomUUID()}.${rule.ext}`; await writeFile(resolve(directory, filename), data, { flag: 'wx' });
-  const imageRef = `/images/${imageFolder}/admin/${filename}`;
+  const imageRef = `/media/images/${imageFolder}/admin/${filename}`;
   if (categoryId !== null && !await saveCategoryHomeImage(categoryId, imageRef)) return NextResponse.json({ error: 'Category not found.' }, { status: 404 });
   return NextResponse.json({ imageRef }, { status: 201 });
 }

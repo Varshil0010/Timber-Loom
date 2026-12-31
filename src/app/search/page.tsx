@@ -5,6 +5,8 @@ import ProductCard from '@/components/product/ProductCard';
 import CategoryAnalyticsLink from '@/components/analytics/CategoryAnalyticsLink';
 import { getSearchResults, type SearchSort } from '@/lib/queries/search';
 
+export const instant = false;
+
 type SearchParams = Record<string, string | string[] | undefined>;
 
 function first(value: string | string[] | undefined): string {

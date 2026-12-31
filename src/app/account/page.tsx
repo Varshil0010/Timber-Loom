@@ -6,6 +6,7 @@ import { currentCustomer } from '@/lib/customer-auth';
 import { getPool } from '@/lib/db';
 import LogoutButton from '@/components/customer/LogoutButton';
 import CustomerSessionGuard from '@/components/customer/CustomerSessionGuard';
+export const instant = false;
 export const metadata: Metadata = { title: 'My Account | Timber & Loom' };
 async function AccountContent() {
   const customer = await currentCustomer(); if (!customer) redirect('/login');

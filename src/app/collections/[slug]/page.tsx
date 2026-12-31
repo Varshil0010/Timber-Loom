@@ -9,6 +9,8 @@ import CollectionFilterPanel from '@/components/collection/CollectionFilters';
 import CollectionSort from '@/components/collection/CollectionSort';
 import { getCollection, type CollectionFilters } from '@/lib/queries/collections';
 
+export const instant = false;
+
 type SearchParams = Record<string, string | string[] | undefined>;
 
 interface CollectionPageProps {

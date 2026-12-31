@@ -11,6 +11,8 @@ import { formatINR } from '@/lib/format';
 import { getProductById, getProductBySlug, getRelatedProducts } from '@/lib/queries/products';
 import type { Product } from '@/lib/types';
 
+export const instant = false;
+
 function ProductDetails({ product }: { product: Product }) {
   const details = [
     ['Brand', product.brand],
