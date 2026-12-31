@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; --admin-ink: #30251d; --admin-bg: #f8f5f0; --admin-accent: #9b5530; }
+body { margin: 0; background: var(--admin-bg); color: var(--admin-ink); font-family: Arial, sans-serif; }
+:focus-visible { outline: 2px solid var(--admin-accent); outline-offset: 3px; }
