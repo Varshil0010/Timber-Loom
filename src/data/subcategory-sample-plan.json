@@ -1,0 +1,62 @@
+[
+  { "categorySlug":"coffee-tables", "parentSlug":"living-room", "title":"Signature Coffee Table", "productType":"Coffee Table", "prefix":"CT", "newCount":3, "basePrice":18000 },
+  { "categorySlug":"lounge-chairs", "parentSlug":"living-room", "title":"Loom Lounge Chair", "productType":"Lounge Chair", "prefix":"LC", "newCount":3, "basePrice":29000 },
+  { "categorySlug":"accent-chairs", "parentSlug":"living-room", "title":"Haven Accent Chair", "productType":"Accent Chair", "prefix":"AC", "newCount":3, "basePrice":22000 },
+  { "categorySlug":"ottomans", "parentSlug":"living-room", "title":"Nest Ottoman", "productType":"Ottoman", "prefix":"OT", "newCount":3, "basePrice":12000 },
+  { "categorySlug":"recliners", "parentSlug":"living-room", "title":"Rio Recliner", "productType":"Recliner", "prefix":"RC", "newCount":3, "basePrice":45000 },
+  { "categorySlug":"sofas", "parentSlug":"living-room", "title":"Cove Sofa", "productType":"Sofa", "prefix":"SF", "newCount":2, "basePrice":80000 },
+  { "categorySlug":"love-seats", "parentSlug":"living-room", "title":"Haven Loveseat", "productType":"Loveseat", "prefix":"LS", "newCount":3, "basePrice":42000 },
+  { "categorySlug":"side-tables", "parentSlug":"living-room", "title":"Oslo Side Table", "productType":"Side Table", "prefix":"ST", "newCount":4, "basePrice":12000 },
+  { "categorySlug":"tv-stands", "parentSlug":"living-room", "title":"Metro TV Stand", "productType":"TV Stand", "prefix":"TV", "newCount":3, "basePrice":18000 },
+  { "categorySlug":"room-dividers", "parentSlug":"living-room", "title":"Canvas Room Divider", "productType":"Room Divider", "prefix":"RD", "newCount":4, "basePrice":16000 },
+
+  { "categorySlug":"beds", "parentSlug":"bedroom", "title":"Haven Platform Bed", "productType":"Bed", "prefix":"BED", "newCount":3, "basePrice":55000 },
+  { "categorySlug":"bunk-beds", "parentSlug":"bedroom", "title":"Pine Bunk Bed", "productType":"Bunk Bed", "prefix":"BUNK", "newCount":4, "basePrice":40000 },
+  { "categorySlug":"headboards", "parentSlug":"bedroom", "title":"Haven Headboard", "productType":"Headboard", "prefix":"HBD", "newCount":3, "basePrice":16000 },
+  { "categorySlug":"nightstands", "parentSlug":"bedroom", "title":"Luna Night Stand", "productType":"Night Stand", "prefix":"NST", "newCount":3, "basePrice":9000 },
+  { "categorySlug":"dressers", "parentSlug":"bedroom", "title":"Drift Dresser", "productType":"Dresser", "prefix":"DRS", "newCount":3, "basePrice":30000 },
+  { "categorySlug":"wardrobes", "parentSlug":"bedroom", "title":"Haven Wardrobe", "productType":"Wardrobe", "prefix":"WRD", "newCount":3, "basePrice":53000 },
+  { "categorySlug":"vanity-sets", "parentSlug":"bedroom", "title":"Serene Vanity Set", "productType":"Vanity Set", "prefix":"VAN", "newCount":4, "basePrice":24000 },
+  { "categorySlug":"mattresses", "parentSlug":"bedroom", "title":"Cloud Mattress", "productType":"Mattress", "prefix":"MAT", "newCount":3, "basePrice":45000 },
+  { "categorySlug":"bedding", "parentSlug":"bedroom", "title":"Linen Bedding Set", "productType":"Bedding", "prefix":"BEDD", "newCount":3, "basePrice":4000 },
+
+  { "categorySlug":"dining-sets", "parentSlug":"dining-kitchen", "title":"Mesa Dining Set", "productType":"Dining Set", "prefix":"DSET", "newCount":3, "basePrice":95000 },
+  { "categorySlug":"dining-tables", "parentSlug":"dining-kitchen", "title":"Mesa Dining Table", "productType":"Dining Table", "prefix":"DTBL", "newCount":3, "basePrice":52000 },
+  { "categorySlug":"dining-chairs", "parentSlug":"dining-kitchen", "title":"Form Dining Chair", "productType":"Dining Chair", "prefix":"DCHR", "newCount":3, "basePrice":8000 },
+  { "categorySlug":"bar-stools", "parentSlug":"dining-kitchen", "title":"Alto Bar Stool", "productType":"Bar Stool", "prefix":"BSTL", "newCount":3, "basePrice":10000 },
+  { "categorySlug":"buffets-sideboards", "parentSlug":"dining-kitchen", "title":"Harbor Sideboard", "productType":"Sideboard", "prefix":"SIDE", "newCount":3, "basePrice":38000 },
+  { "categorySlug":"bar-carts", "parentSlug":"dining-kitchen", "title":"Harbor Bar Cart", "productType":"Bar Cart", "prefix":"BCAR", "newCount":4, "basePrice":15000 },
+  { "categorySlug":"wine-racks", "parentSlug":"dining-kitchen", "title":"Oak Wine Rack", "productType":"Wine Rack", "prefix":"WRAC", "newCount":4, "basePrice":12000 },
+  { "categorySlug":"kitchen-carts", "parentSlug":"dining-kitchen", "title":"Nook Kitchen Cart", "productType":"Kitchen Cart", "prefix":"KCAR", "newCount":4, "basePrice":18000 },
+
+  { "categorySlug":"office-desks", "parentSlug":"office", "title":"Desk Pro Work Desk", "productType":"Desk", "prefix":"DESK", "newCount":3, "basePrice":35000 },
+  { "categorySlug":"office-chairs", "parentSlug":"office", "title":"Ergon Office Chair", "productType":"Office Chair", "prefix":"OCHR", "newCount":3, "basePrice":25000 },
+  { "categorySlug":"bookcases", "parentSlug":"office", "title":"Stack Bookcase", "productType":"Bookcase", "prefix":"BOOK", "newCount":3, "basePrice":20000 },
+  { "categorySlug":"filing-cabinets", "parentSlug":"office", "title":"WorkHaus File Cabinet", "productType":"File Cabinet", "prefix":"FCAB", "newCount":4, "basePrice":15000 },
+  { "categorySlug":"office-storage", "parentSlug":"office", "title":"WorkHaus Storage Cabinet", "productType":"Office Storage", "prefix":"OSTR", "newCount":4, "basePrice":18000 },
+
+  { "categorySlug":"patio-sets", "parentSlug":"outdoor", "title":"Palma Patio Set", "productType":"Patio Set", "prefix":"PSET", "newCount":3, "basePrice":65000 },
+  { "categorySlug":"outdoor-seating", "parentSlug":"outdoor", "title":"Palma Outdoor Sofa", "productType":"Outdoor Seating", "prefix":"OSEA", "newCount":3, "basePrice":40000 },
+  { "categorySlug":"outdoor-tables", "parentSlug":"outdoor", "title":"Palma Outdoor Table", "productType":"Outdoor Table", "prefix":"OTBL", "newCount":3, "basePrice":22000 },
+  { "categorySlug":"outdoor-decor", "parentSlug":"outdoor", "title":"SunCraft Outdoor Lantern", "productType":"Outdoor Decor", "prefix":"ODEC", "newCount":4, "basePrice":6000 },
+
+  { "categorySlug":"entry-benches", "parentSlug":"entryway", "title":"Entry Storage Bench", "productType":"Entry Bench", "prefix":"EBEN", "newCount":3, "basePrice":13000 },
+  { "categorySlug":"consoles", "parentSlug":"entryway", "title":"Axis Console Table", "productType":"Console Table", "prefix":"ECON", "newCount":3, "basePrice":17000 },
+  { "categorySlug":"shoe-racks", "parentSlug":"entryway", "title":"Oak Shoe Rack", "productType":"Shoe Rack", "prefix":"SHOE", "newCount":4, "basePrice":9000 },
+  { "categorySlug":"coat-racks", "parentSlug":"entryway", "title":"Entry Coat Rack", "productType":"Coat Rack", "prefix":"COAT", "newCount":4, "basePrice":7000 },
+
+  { "categorySlug":"rugs", "parentSlug":"decor", "title":"Loom Area Rug", "productType":"Rug", "prefix":"RUG", "newCount":4, "basePrice":12000 },
+  { "categorySlug":"wall-art", "parentSlug":"decor", "title":"ArtHouse Wall Art", "productType":"Wall Art", "prefix":"WART", "newCount":4, "basePrice":6000 },
+  { "categorySlug":"vases", "parentSlug":"decor", "title":"Terra Ceramic Vase", "productType":"Vase", "prefix":"VASE", "newCount":3, "basePrice":3000 },
+  { "categorySlug":"planters", "parentSlug":"decor", "title":"Terra Planter", "productType":"Planter", "prefix":"PLAN", "newCount":4, "basePrice":2500 },
+  { "categorySlug":"clocks", "parentSlug":"decor", "title":"ArtHouse Wall Clock", "productType":"Clock", "prefix":"CLOCK", "newCount":4, "basePrice":4000 },
+  { "categorySlug":"baskets", "parentSlug":"decor", "title":"Woven Storage Basket", "productType":"Basket", "prefix":"BASK", "newCount":4, "basePrice":3000 },
+
+  { "categorySlug":"wall-mirrors", "parentSlug":"mirrors", "title":"Round Wall Mirror", "productType":"Wall Mirror", "prefix":"WMIR", "newCount":3, "basePrice":8000 },
+  { "categorySlug":"floor-mirrors", "parentSlug":"mirrors", "title":"Arch Floor Mirror", "productType":"Floor Mirror", "prefix":"FMIR", "newCount":3, "basePrice":19000 },
+
+  { "categorySlug":"chandeliers", "parentSlug":"lighting", "title":"BrightNest Chandelier", "productType":"Chandelier", "prefix":"CHAN", "newCount":4, "basePrice":28000 },
+  { "categorySlug":"table-lamps", "parentSlug":"lighting", "title":"Arc Table Lamp", "productType":"Table Lamp", "prefix":"TLMP", "newCount":3, "basePrice":6000 },
+  { "categorySlug":"floor-lamps", "parentSlug":"lighting", "title":"Arc Floor Lamp", "productType":"Floor Lamp", "prefix":"FLMP", "newCount":2, "basePrice":15000 },
+  { "categorySlug":"pendants", "parentSlug":"lighting", "title":"Dome Pendant Light", "productType":"Pendant Light", "prefix":"PEND", "newCount":3, "basePrice":12000 }
+]

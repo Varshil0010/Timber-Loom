@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "quote": "The Haven Sofa Sectional transformed our living room. The quality is exceptional and delivery was seamless.",
+    "name": "Priya Sharma",
+    "role": "Interior Designer, Mumbai",
+    "rating": 5,
+    "avatar": ""
+  },
+  {
+    "id": 2,
+    "quote": "Bought the Mesa Dining Set for our new home. The walnut finish is stunning and it seats eight comfortably.",
+    "name": "Rahul Mehta",
+    "role": "Homeowner, Bengaluru",
+    "rating": 5,
+    "avatar": ""
+  },
+  {
+    "id": 3,
+    "quote": "Timber & Loom's customer service went above and beyond. My wardrobe arrived perfectly assembled.",
+    "name": "Anita Desai",
+    "role": "Home Blogger, Delhi",
+    "rating": 4,
+    "avatar": ""
+  },
+  {
+    "id": 4,
+    "quote": "The Ergon Office Chair has changed my work-from-home setup completely. No more back aches after long hours.",
+    "name": "Vikram Nair",
+    "role": "Software Engineer, Pune",
+    "rating": 5,
+    "avatar": ""
+  },
+  {
+    "id": 5,
+    "quote": "Great range, honest pricing and fast delivery to Hyderabad. Will definitely shop again.",
+    "name": "Sunita Rao",
+    "role": "Architect, Hyderabad",
+    "rating": 4,
+    "avatar": ""
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "parentId": null,
+    "name": "New Launch",
+    "slug": "new-launch",
+    "sortOrder": 1,
+    "isVisible": true,
+    "columns": [],
+    "promo": null
+  },
+  {
+    "id": 2,
+    "parentId": null,
+    "name": "Living Room",
+    "slug": "living-room",
+    "sortOrder": 2,
+    "isVisible": true,
+    "columns": [
+      {
+        "items": [
+          {
+            "name": "Coffee Tables",
+            "slug": "coffee-tables"
+          },
+          {
+            "name": "Lounge Chairs",
+            "slug": "lounge-chairs"
+          },
+          {
+            "name": "Accent Chairs",
+            "slug": "accent-chairs"
+          },
+          {
+            "name": "Ottomans",
+            "slug": "ottomans"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Recliners",
+            "slug": "recliners"
+          },
+          {
+            "name": "Sofas",
+            "slug": "sofas"
+          },
+          {
+            "name": "Loveseats",
+            "slug": "love-seats"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Side Tables",
+            "slug": "side-tables"
+          },
+          {
+            "name": "TV Stands",
+            "slug": "tv-stands"
+          },
+          {
+            "name": "Room Dividers",
+            "slug": "room-dividers"
+          }
+        ]
+      }
+    ],
+    "promo": {
+      "image": "/images/banner/everyday-living.jpg",
+      "imageAlt": "Curated living room furniture",
+      "title": "Style Your Living Room",
+      "cta": "Explore Now",
+      "href": "/living-room"
+    }
+  },
+  {
+    "id": 3,
+    "parentId": null,
+    "name": "Bedroom",
+    "slug": "bedroom",
+    "sortOrder": 3,
+    "isVisible": true,
+    "columns": [
+      {
+        "items": [
+          {
+            "name": "Beds",
+            "slug": "beds"
+          },
+          {
+            "name": "Bunk Beds",
+            "slug": "bunk-beds"
+          },
+          {
+            "name": "Headboards",
+            "slug": "headboards"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Night Stands",
+            "slug": "nightstands"
+          },
+          {
+            "name": "Dressers",
+            "slug": "dressers"
+          },
+          {
+            "name": "Wardrobes",
+            "slug": "wardrobes"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Vanity Sets",
+            "slug": "vanity-sets"
+          },
+          {
+            "name": "Mattresses",
+            "slug": "mattresses"
+          },
+          {
+            "name": "Bedding",
+            "slug": "bedding"
+          }
+        ]
+      }
+    ],
+    "promo": {
+      "image": "/images/menu/bedroom.jpg",
+      "imageAlt": "Serene bedroom furniture",
+      "title": "Rest Better, Live Better",
+      "cta": "Shop Bedroom",
+      "href": "/bedroom"
+    }
+  },
+  {
+    "id": 4,
+    "parentId": null,
+    "name": "Dining & Kitchen",
+    "slug": "dining-kitchen",
+    "sortOrder": 4,
+    "isVisible": true,
+    "columns": [
+      {
+        "items": [
+          {
+            "name": "Dining Sets",
+            "slug": "dining-sets"
+          },
+          {
+            "name": "Dining Tables",
+            "slug": "dining-tables"
+          },
+          {
+            "name": "Dining Chairs",
+            "slug": "dining-chairs"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Bar Stools",
+            "slug": "bar-stools"
+          },
+          {
+            "name": "Sideboards",
+            "slug": "buffets-sideboards"
+          },
+          {
+            "name": "Bar Carts",
+            "slug": "bar-carts"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Wine Racks",
+            "slug": "wine-racks"
+          },
+          {
+            "name": "Kitchen Carts",
+            "slug": "kitchen-carts"
+          }
+        ]
+      }
+    ],
+    "promo": {
+      "image": "/images/products/dining-tables-v2.jpg",
+      "imageAlt": "Dining table set for a meal",
+      "title": "Gather Around the Table",
+      "cta": "Shop Dining",
+      "href": "/dining-kitchen"
+    }
+  },
+  {
+    "id": 5,
+    "parentId": null,
+    "name": "Office",
+    "slug": "office",
+    "sortOrder": 5,
+    "isVisible": true,
+    "columns": [
+      {
+        "items": [
+          {
+            "name": "Desks",
+            "slug": "office-desks"
+          },
+          {
+            "name": "Office Chairs",
+            "slug": "office-chairs"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Bookcases",
+            "slug": "bookcases"
+          },
+          {
+            "name": "File Cabinets",
+            "slug": "filing-cabinets"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Storage",
+            "slug": "office-storage"
+          }
+        ]
+      }
+    ],
+    "promo": {
+      "image": "/images/products/office-storage-v2.jpg",
+      "imageAlt": "Organized home office furniture",
+      "title": "Work Smarter at Home",
+      "cta": "Shop Office",
+      "href": "/office"
+    }
+  },
+  {
+    "id": 6,
+    "parentId": null,
+    "name": "Outdoor",
+    "slug": "outdoor",
+    "sortOrder": 6,
+    "isVisible": true,
+    "columns": [
+      {
+        "items": [
+          {
+            "name": "Patio Sets",
+            "slug": "patio-sets"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Outdoor Seating",
+            "slug": "outdoor-seating"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Outdoor Tables",
+            "slug": "outdoor-tables"
+          },
+          {
+            "name": "Outdoor Decor",
+            "slug": "outdoor-decor"
+          }
+        ]
+      }
+    ],
+    "promo": {
+      "image": "/images/products/patio-sets-v2.jpg",
+      "imageAlt": "Outdoor patio furniture",
+      "title": "Make Room for Outdoors",
+      "cta": "Shop Outdoor",
+      "href": "/outdoor"
+    }
+  },
+  {
+    "id": 7,
+    "parentId": null,
+    "name": "Entryway",
+    "slug": "entryway",
+    "sortOrder": 7,
+    "isVisible": true,
+    "columns": [
+      {
+        "items": [
+          {
+            "name": "Entry Benches",
+            "slug": "entry-benches"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Consoles",
+            "slug": "consoles"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Shoe Racks",
+            "slug": "shoe-racks"
+          },
+          {
+            "name": "Coat Racks",
+            "slug": "coat-racks"
+          }
+        ]
+      }
+    ],
+    "promo": {
+      "image": "/images/products/entry-benches-v2.jpg",
+      "imageAlt": "Welcoming entryway furniture",
+      "title": "A Warm Welcome Home",
+      "cta": "Shop Entryway",
+      "href": "/entryway"
+    }
+  },
+  {
+    "id": 8,
+    "parentId": null,
+    "name": "Decor",
+    "slug": "decor",
+    "sortOrder": 8,
+    "isVisible": true,
+    "columns": [
+      {
+        "items": [
+          {
+            "name": "Rugs",
+            "slug": "rugs"
+          },
+          {
+            "name": "Wall Art",
+            "slug": "wall-art"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Vases",
+            "slug": "vases"
+          },
+          {
+            "name": "Planters",
+            "slug": "planters"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Clocks",
+            "slug": "clocks"
+          },
+          {
+            "name": "Baskets",
+            "slug": "baskets"
+          }
+        ]
+      }
+    ],
+    "promo": {
+      "image": "/images/menu/decor.jpg",
+      "imageAlt": "Decor accents for a thoughtfully styled home",
+      "title": "The Finishing Touches",
+      "cta": "Shop Decor",
+      "href": "/decor"
+    }
+  },
+  {
+    "id": 9,
+    "parentId": null,
+    "name": "Mirrors",
+    "slug": "mirrors",
+    "sortOrder": 9,
+    "isVisible": true,
+    "columns": [
+      {
+        "items": [
+          {
+            "name": "Wall Mirrors",
+            "slug": "wall-mirrors"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Floor Mirrors",
+            "slug": "floor-mirrors"
+          }
+        ]
+      },
+      {
+        "items": []
+      }
+    ],
+    "promo": {
+      "image": "/images/products/wall-mirrors-v2.jpg",
+      "imageAlt": "Decorative mirror in a bright interior",
+      "title": "Reflect Your Style",
+      "cta": "Shop Mirrors",
+      "href": "/mirrors"
+    }
+  },
+  {
+    "id": 10,
+    "parentId": null,
+    "name": "Lighting",
+    "slug": "lighting",
+    "sortOrder": 10,
+    "isVisible": true,
+    "columns": [
+      {
+        "items": [
+          {
+            "name": "Chandeliers",
+            "slug": "chandeliers"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Table Lamps",
+            "slug": "table-lamps"
+          },
+          {
+            "name": "Floor Lamps",
+            "slug": "floor-lamps"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Pendants",
+            "slug": "pendants"
+          }
+        ]
+      }
+    ],
+    "promo": {
+      "image": "/images/menu/lighting.jpg",
+      "imageAlt": "Warm decorative lighting",
+      "title": "Light the Way Home",
+      "cta": "Shop Lighting",
+      "href": "/lighting"
+    }
+  },
+  {
+    "id": 11,
+    "parentId": null,
+    "name": "Sale",
+    "slug": "sale",
+    "sortOrder": 11,
+    "isVisible": true,
+    "isAccent": true,
+    "columns": [
+      {
+        "items": [
+          {
+            "name": "Price Drops",
+            "slug": "price-drops"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "New Arrivals",
+            "slug": "new-arrivals"
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "name": "Clearance",
+            "slug": "clearance"
+          }
+        ]
+      }
+    ],
+    "promo": {
+      "image": "/images/products/dining-tables-v2.jpg",
+      "imageAlt": "Selected furniture sale items",
+      "title": "Find Your New Favourite",
+      "cta": "Shop the Sale",
+      "href": "/sale"
+    }
+  },
+  {
+    "id": 12,
+    "parentId": null,
+    "name": "Blogs",
+    "slug": "blogs",
+    "sortOrder": 12,
+    "isVisible": true,
+    "columns": [],
+    "promo": null
+  },
+  {
+    "id": 13,
+    "parentId": null,
+    "name": "Gift Registry",
+    "slug": "gift-registry",
+    "sortOrder": 13,
+    "isVisible": true,
+    "columns": [],
+    "promo": null
+  }
+]

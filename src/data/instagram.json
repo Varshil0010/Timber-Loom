@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "image": "/images/instagram/post-1.jpg",
+    "imageAlt": "Living room corner styled with Timber & Loom pieces",
+    "href": "#"
+  },
+  {
+    "id": 2,
+    "image": "/images/instagram/post-2.jpg",
+    "imageAlt": "Walnut coffee table detail shot",
+    "href": "#"
+  },
+  {
+    "id": 3,
+    "image": "/images/instagram/post-3.jpg",
+    "imageAlt": "Bedroom styled with layered linen textiles",
+    "href": "#"
+  },
+  {
+    "id": 4,
+    "image": "/images/instagram/post-4.jpg",
+    "imageAlt": "Dining table set for a festive gathering",
+    "href": "#"
+  },
+  {
+    "id": 5,
+    "image": "/images/instagram/post-5.jpg",
+    "imageAlt": "Home office desk setup with accessories",
+    "href": "#"
+  },
+  {
+    "id": 6,
+    "image": "/images/instagram/post-6.jpg",
+    "imageAlt": "Ceramic vases arranged on a console table",
+    "href": "#"
+  },
+  {
+    "id": 7,
+    "image": "/images/instagram/post-7.jpg",
+    "imageAlt": "Outdoor patio seating in natural rattan",
+    "href": "#"
+  },
+  {
+    "id": 8,
+    "image": "/images/instagram/post-8.jpg",
+    "imageAlt": "Floor lamp casting warm evening light",
+    "href": "#"
+  }
+]

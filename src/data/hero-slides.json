@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "headline": "Furniture Made for Everyday Living",
+    "subCopy": "Curated pieces that bring warmth, comfort and character to every room.",
+    "cta": "Shop the Collection",
+    "ctaHref": "#",
+    "desktopImage": "/images/banner/everyday-living.jpg",
+    "desktopImageAlt": "Warm living room with a sofa, coffee table and natural light",
+    "mobileImage": "/images/banner/everyday-living.jpg",
+    "mobileImageAlt": "Warm living room with a sofa and coffee table",
+    "imageWidth": 900,
+    "imageHeight": 475,
+    "objectPosition": {
+      "x": 34,
+      "y": 85
+    },
+    "hotspots": [
+      {
+        "label": "Sofas",
+        "href": "/collections/sofas",
+        "x": 48,
+        "y": 60,
+        "labelSide": "left"
+      },
+      {
+        "label": "Coffee Tables",
+        "href": "/collections/coffee-tables",
+        "x": 50,
+        "y": 70,
+        "labelSide": "left"
+      },
+      {
+        "label": "Lounge Chairs",
+        "href": "/collections/lounge-chairs",
+        "x": 27,
+        "y": 64,
+        "labelSide": "left"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "headline": "Sleep Like Never Before",
+    "subCopy": "Discover our bedroom collection — platform beds, plush mattresses and serene styling.",
+    "cta": "Shop Bedroom",
+    "ctaHref": "/collections/bedroom",
+    "desktopImage": "/images/hero/slide-2.jpg",
+    "desktopImageAlt": "Serene bedroom with a platform bed and soft linen",
+    "mobileImage": "/images/hero/slide-2.jpg",
+    "mobileImageAlt": "Serene bedroom with a platform bed",
+    "imageWidth": 900,
+    "imageHeight": 600,
+    "objectPosition": {
+      "x": 25,
+      "y": 50
+    },
+    "hotspots": [
+      {
+        "label": "Beds",
+        "href": "/collections/beds",
+        "x": 48,
+        "y": 58,
+        "labelSide": "left"
+      },
+      {
+        "label": "Night Stands",
+        "href": "/collections/nightstands",
+        "x": 25,
+        "y": 63,
+        "labelSide": "right"
+      },
+      {
+        "label": "Table Lamps",
+        "href": "/collections/table-lamps",
+        "x": 22,
+        "y": 36,
+        "labelSide": "right"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "headline": "Festive Sale — Up to 30% Off",
+    "subCopy": "Limited-time deals across living, dining and bedroom. Free shipping on all orders.",
+    "cta": "Shop the Sale",
+    "ctaHref": "/sale",
+    "desktopImage": "/images/products/dining-tables-v2.jpg",
+    "desktopImageAlt": "Festive home décor arrangement with warm lighting",
+    "mobileImage": "/images/products/dining-tables-v2.jpg",
+    "mobileImageAlt": "Festive home décor with warm lighting",
+    "imageWidth": 900,
+    "imageHeight": 1352,
+    "objectPosition": {
+      "x": 50,
+      "y": 63
+    },
+    "hotspots": [
+      {
+        "label": "Wall Art",
+        "href": "/collections/wall-art",
+        "x": 28,
+        "y": 52,
+        "labelSide": "left"
+      },
+      {
+        "label": "Dining Chairs",
+        "href": "/collections/dining-chairs",
+        "x": 48,
+        "y": 66,
+        "labelSide": "left"
+      },
+      {
+        "label": "Dining Sets",
+        "href": "/collections/dining-sets",
+        "x": 56,
+        "y": 61,
+        "labelSide": "left"
+      }
+    ]
+  }
+]

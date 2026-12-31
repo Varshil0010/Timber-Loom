@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+@keyframes mobile-menu-in {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes hero-letter-in {
+  from { opacity: 0; transform: translateY(0.28em); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes hero-slide-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes hero-copy-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes hero-product-in { from { opacity: 0; transform: translateY(1.5rem); } to { opacity: 1; transform: translateY(0); } }
+@keyframes hero-cream-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes hero-progress-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes seasonal-sale-glide { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+@keyframes curated-platform-breathe { 0%, 100% { transform: translateX(-50%) scaleX(.94); opacity: .7; } 50% { transform: translateX(-50%) scaleX(1); opacity: .9; } }
+.hero-letter { opacity: 0; animation: hero-letter-in 220ms ease-out forwards; }
+.hero-slide-in { animation: hero-slide-in 450ms ease-out both; }
+.hero-copy { opacity: 0; animation: hero-copy-in 500ms ease-out forwards; }
+.hero-label { opacity: 0; animation: hero-copy-in 400ms ease-out forwards; }
+.hero-hotspot { position: absolute; display: block; width: 40px; height: 40px; transform: translate(-50%, -50%); border-radius: 9999px; outline: none; }
+.hero-hotspot:focus-visible { outline: 2px solid white; outline-offset: 3px; box-shadow: 0 0 0 6px rgb(35 29 24 / .7); }
+.hero-hotspot-dot { position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; transform: translate(-50%, -50%); border: 2px solid rgb(255 255 255 / .95); border-radius: 50%; background: white; box-shadow: 0 1px 8px rgb(0 0 0 / .45); }
+.hero-hotspot-dot::before { position: absolute; inset: -8px; border: 1.5px solid rgb(255 255 255 / .85); border-radius: 50%; content: ""; animation: hero-hotspot-pulse 1.8s ease-out infinite; }
+@keyframes hero-hotspot-pulse { 0% { transform: scale(.45); opacity: .9; } 100% { transform: scale(1.45); opacity: 0; } }
+.hero-hotspot-label { position: absolute; top: 50%; width: max-content; max-width: 150px; transform: translateY(-50%); border: 1px solid rgb(255 255 255 / .48); border-radius: 9999px; background: rgb(255 255 255 / .22); padding: .35rem .65rem; color: white; font-size: .75rem; font-weight: 600; line-height: 1.1; box-shadow: 0 3px 12px rgb(0 0 0 / .14); backdrop-filter: blur(10px); }
+.hero-hotspot-label-left { right: calc(100% + 4px); }
+.hero-hotspot-label-right { left: calc(100% + 4px); }
+.hero-product { opacity: 0; animation: hero-product-in 500ms cubic-bezier(.2,.7,.25,1) forwards; }
+.hero-cream-fade { animation: hero-cream-fade 550ms ease-in forwards; }
+.hero-progress { transform-origin: left; animation: hero-progress-in 7.8s linear both; }
+.seasonal-sale-viewport { overflow: hidden; }
+.seasonal-sale-track { display: flex; width: max-content; animation: seasonal-sale-glide 40s linear infinite; }
+.seasonal-sale-group { display: flex; width: max-content; flex: none; gap: 1rem; padding-right: 1rem; }
+.seasonal-sale-viewport:hover .seasonal-sale-track, .seasonal-sale-viewport:focus-within .seasonal-sale-track { animation-play-state: paused; }
+.seasonal-sale-actions { opacity: 0; transform: translateY(.5rem); transition: opacity 180ms ease, transform 180ms ease; }
+.seasonal-sale-card:hover .seasonal-sale-actions, .seasonal-sale-card:focus-within .seasonal-sale-actions { opacity: 1; transform: translateY(0); }
+@media (hover: none) { .seasonal-sale-actions { opacity: 1; transform: none; } }
+@media (max-width: 767px) { .hero-hotspot { width: 52px; height: 52px; } .hero-hotspot-label { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-hotspot-dot::before { animation: none; }
+  .seasonal-sale-viewport { overflow-x: auto; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory; }
+  .seasonal-sale-track { animation: none; }
+  .seasonal-sale-group > li { scroll-snap-align: start; }
+  .seasonal-sale-actions { opacity: 1; transform: none; transition: none; }
+}
+.curated-showroom { background: radial-gradient(ellipse at 50% 43%, color-mix(in srgb, var(--color-brand-cream) 80%, white) 0%, transparent 55%), linear-gradient(180deg, var(--color-brand-bg), var(--color-brand-cream)); }
+.curated-showroom-stage { height: 320px; isolation: isolate; }
+.curated-showroom-platform { position: absolute; z-index: 0; left: 50%; bottom: 5px; width: min(64vw, 650px); height: 54px; border-radius: 50%; background: radial-gradient(ellipse at 50% 34%, color-mix(in srgb, var(--color-brand-cream) 85%, white), color-mix(in srgb, var(--color-brand-sage) 34%, var(--color-brand-cream))); box-shadow: 0 18px 35px color-mix(in srgb, var(--color-brand-walnut) 18%, transparent), inset 0 4px 12px rgb(255 255 255 / .72); animation: curated-platform-breathe 5s ease-in-out infinite; }
+.curated-showroom-slot { position: absolute; z-index: 1; top: 4px; left: 50%; height: 285px; transition: transform 700ms cubic-bezier(.2,.75,.25,1), opacity 700ms ease; will-change: transform; }
+.curated-showroom-slot-center { z-index: 3; width: min(72vw, 400px); transform: translateX(-50%) scale(1); opacity: 1; }
+.curated-showroom-slot-left { width: min(54vw, 300px); transform: translateX(calc(-50% - 370px)) scale(.78); opacity: .58; }
+.curated-showroom-slot-right { width: min(54vw, 300px); transform: translateX(calc(-50% + 370px)) scale(.78); opacity: .58; }
+.curated-showroom-image-link, .curated-showroom-side-button { display: block; width: 100%; height: 100%; }
+.curated-showroom-side-button { cursor: pointer; }
+.curated-showroom-art { display: block; width: 100%; height: 100%; }
+.curated-showroom-art-transparent { object-fit: contain; filter: drop-shadow(0 18px 18px rgb(62 47 35 / .22)); }
+.curated-showroom-art-framed { border: 1px solid var(--color-brand-border); border-radius: 1.5rem; object-fit: cover; box-shadow: 0 18px 30px rgb(62 47 35 / .18); }
+.curated-showroom-details { position: relative; z-index: 5; }
+.curated-showroom-arrow { display: grid; width: 2.75rem; height: 2.75rem; flex: none; place-items: center; border: 1px solid var(--color-brand-border); border-radius: 9999px; background: white; color: var(--color-brand-walnut); box-shadow: 0 5px 18px rgb(62 47 35 / .08); transition: color 180ms ease, background-color 180ms ease; }
+.curated-showroom-arrow:hover:not(:disabled) { background: var(--color-brand-accent); color: white; }
+.curated-showroom-arrow:disabled { opacity: .45; }
+@media (max-width: 639px) {
+  .curated-showroom-stage { height: 270px; }
+  .curated-showroom-slot { height: 240px; }
+  .curated-showroom-slot-center { width: min(76vw, 350px); }
+  .curated-showroom-slot-left { width: min(48vw, 235px); transform: translateX(calc(-50% - 64vw)) scale(.72); }
+  .curated-showroom-slot-right { width: min(48vw, 235px); transform: translateX(calc(-50% + 64vw)) scale(.72); }
+  .curated-showroom-platform { bottom: 1px; width: 78vw; height: 42px; }
+  .curated-showroom-details { gap: .5rem; }
+  .curated-showroom-arrow { width: 2.25rem; height: 2.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .curated-showroom-slot, .curated-showroom-platform, .curated-showroom-arrow { animation: none; transition: none; }
+}
+.category-mosaic { display: grid; width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "dining dining" "dining dining" "lighting lighting" "mirrors outdoor" "entry office" "living living" "living living" "decor decor"; grid-auto-rows: 140px; grid-auto-flow: dense; column-gap: 12px; row-gap: 12px; }
+.category-mosaic-tile { min-width: 0; min-height: 0; }
+.category-mosaic-area-dining-kitchen { grid-area: dining; }
+.category-mosaic-area-lighting { grid-area: lighting; }
+.category-mosaic-area-mirrors { grid-area: mirrors; }
+.category-mosaic-area-outdoor { grid-area: outdoor; }
+.category-mosaic-area-entryway { grid-area: entry; }
+.category-mosaic-area-office { grid-area: office; }
+.category-mosaic-area-living-room { grid-area: living; }
+.category-mosaic-area-decor { grid-area: decor; }
+.category-mosaic-area-lighting .category-mosaic-image { object-fit: contain; background: var(--color-brand-cream); }
+.category-mosaic-link { position: relative; display: block; width: 100%; height: 100%; min-height: 110px; overflow: hidden; border-radius: .625rem; background: var(--color-brand-cream); color: white; }
+.category-mosaic-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 420ms cubic-bezier(.2,.7,.25,1); }
+.category-mosaic-link:hover .category-mosaic-image { transform: scale(1.045); }
+.category-mosaic-shade { position: absolute; inset: 38% 0 0; background: linear-gradient(180deg, transparent, rgb(0 0 0 / .68)); }
+.category-mosaic-name { position: absolute; right: .75rem; bottom: .7rem; left: .75rem; color: white; font-size: .9rem; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; text-shadow: 0 1px 5px rgb(0 0 0 / .4); }
+.category-mosaic-link:focus-visible { z-index: 2; outline: 3px solid var(--color-brand-accent); outline-offset: 3px; }
+.product-gallery-main-image { transition: transform 450ms cubic-bezier(.2,.7,.25,1); }
+.product-gallery-arrow { display: grid; width: 2.5rem; height: 2.5rem; flex: none; place-items: center; border: 1px solid var(--color-brand-border); border-radius: 9999px; background: white; color: var(--color-brand-walnut); }
+.product-gallery-arrow:hover { background: var(--color-brand-cream); }
+@media (hover: hover) and (min-width: 768px) { .product-gallery-main:hover .product-gallery-main-image { transform: scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { .product-gallery-main-image { transition: none; } }
+@media (min-width: 1024px) {
+  .category-mosaic { grid-template-columns: 1fr 1fr 0 1fr 1fr; grid-template-areas: "dining dining . lighting lighting" "dining dining . mirrors outdoor" "entry office . living living" "decor decor . living living"; grid-auto-rows: 170px; column-gap: 12px; row-gap: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .category-mosaic-image { transition: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide-in, .hero-letter, .hero-copy, .hero-label, .hero-product, .hero-cream-fade, .hero-progress { animation: none; opacity: 1; transform: none; }
+}
+
+/* ─── Brand design tokens ───────────────────────────────────────────────────
+   All palette values are defined here as CSS custom properties and exposed
+   to Tailwind via the @theme block so they can be used as utility classes,
+   e.g. bg-brand-bg, text-brand-accent, border-brand-walnut, etc.
+   ────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* Palette */
+  --color-brand-bg:       #FAF7F2; /* off-white page background          */
+  --color-brand-walnut:   #3E2F23; /* deep walnut — primary text, footer  */
+  --color-brand-accent:   #963F2F; /* deep rust — CTAs, top bar, badges  */
+  --color-brand-sage:     #7A8B6F; /* muted sage — secondary / supporting */
+  --color-brand-cream:    #F5EFE6; /* slightly warmer off-white for cards */
+  --color-brand-border:   #E8E0D5; /* subtle warm border                  */
+  --color-brand-forest:   #9CAF88 ; /* rich dark green — seasonal sale panel*/
+
+  /* Typography */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: Georgia, "Times New Roman", serif;
+}
+
+@theme inline {
+  /* Expose palette to Tailwind utility classes */
+  --color-brand-bg:     var(--color-brand-bg);
+  --color-brand-walnut: var(--color-brand-walnut);
+  --color-brand-accent: var(--color-brand-accent);
+  --color-brand-sage:   var(--color-brand-sage);
+  --color-brand-cream:  var(--color-brand-cream);
+  --color-brand-border: var(--color-brand-border);
+  --color-brand-forest: var(--color-brand-forest);
+
+  --font-sans: var(--font-sans);
+}
+
+/* ─── Base styles ────────────────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-walnut);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.025em;
+}
+
+/* ─── Focus ring ─────────────────────────────────────────────────────────── */
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-accent);
+  outline-offset: 3px;
+}
+
+/* ─── Utility: visually hidden (screen-reader only) ─────────────────────── */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

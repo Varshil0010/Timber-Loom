@@ -1,0 +1,101 @@
+{
+  "topBar": {
+    "phone": "XXXXX XXXXX",
+    "hours": "Mon–Sat 10 AM – 7 PM IST",
+    "freeShipping": "Free Shipping on Orders Above ₹10,000",
+    "tagline": "Timeless Designs. Priceless Values."
+  },
+  "trustBadges": [
+    { "icon": "🔒", "heading": "Private Inquiries",       "body": "Your contact details are used to respond to your inquiry" },
+    { "icon": "🚚", "heading": "Free Shipping",            "body": "On all orders above ₹10,000 across India" },
+    { "icon": "📦", "heading": "White Glove Delivery",    "body": "Available on select furniture items" },
+    { "icon": "⭐", "heading": "Top-Rated Quality",        "body": "4.8 / 5 average across 2,400+ reviews" }
+  ],
+  "faq": [
+    {
+      "id": 1,
+      "question": "How long does delivery take?",
+      "answer": "Standard delivery takes 7–10 business days. White glove delivery (assembly included) is available in Mumbai, Delhi, Bengaluru, Pune and Hyderabad — typically 5–7 days."
+    },
+    {
+      "id": 2,
+      "question": "Can I return a product?",
+      "answer": "Yes. We offer a 30-day return window for most items in original, unused condition. Contact our support team to initiate a return and we'll arrange a free pickup."
+    },
+    {
+      "id": 3,
+      "question": "Do you offer EMI options?",
+      "answer": "Yes — 0% EMI for 3 and 6 months is available via Razorpay on orders above ₹15,000 using major credit and debit cards."
+    },
+    {
+      "id": 4,
+      "question": "Is assembly included?",
+      "answer": "Basic self-assembly instructions are provided with every product. Paid assembly service is available in select cities."
+    },
+    {
+      "id": 5,
+      "question": "How do I track my order?",
+      "answer": "You'll receive a shipping confirmation email with a tracking link as soon as your order dispatches. You can also track it in the Orders section of your account."
+    },
+    {
+      "id": 6,
+      "question": "What if my product arrives damaged?",
+      "answer": "Please document any damage with photos within 48 hours of delivery and email us at support@timberandloom.in. We'll replace the item or issue a full refund — your choice."
+    }
+  ],
+  "footerColumns": [
+    {
+      "heading": "Shop",
+      "links": [
+        { "label": "New Launch",      "href": "#" },
+        { "label": "Living Room",     "href": "#" },
+        { "label": "Bedroom",         "href": "#" },
+        { "label": "Dining & Kitchen","href": "#" },
+        { "label": "Office",          "href": "#" },
+        { "label": "Sale",            "href": "/sale" }
+      ]
+    },
+    {
+      "heading": "Company",
+      "links": [
+        { "label": "About Us",        "href": "#" },
+        { "label": "Careers",         "href": "#" },
+        { "label": "Press",           "href": "#" },
+        { "label": "Blog",            "href": "#" },
+        { "label": "Gift Registry",   "href": "#" }
+      ]
+    },
+    {
+      "heading": "Support",
+      "links": [
+        { "label": "Contact Us",      "href": "#" },
+        { "label": "Track Order",     "href": "#" },
+        { "label": "Returns & Exchanges", "href": "#" },
+        { "label": "FAQs",            "href": "#" },
+        { "label": "Warranty",        "href": "#" }
+      ]
+    }
+  ],
+  "paymentMethods": ["Visa", "Mastercard", "Amex", "PayPal", "Apple Pay"],
+  "instagramHandle": "@timberandloom",
+  "copyrightName": "Timber & Loom Furniture Pvt. Ltd.",
+  "copyrightYear": 2025,
+  "footerBlurb": "Furniture made for everyday living — thoughtfully designed, honestly priced, and delivered with care across India.",
+  "socialLinks": [
+    { "label": "Instagram", "href": "#" },
+    { "label": "Facebook",  "href": "#" },
+    { "label": "Pinterest", "href": "#" },
+    { "label": "YouTube",   "href": "#" }
+  ],
+  "newsletter": {
+    "heading": "Join the Timber & Loom circle",
+    "placeholder": "Enter your email address",
+    "note": "Demo form — submissions are not stored."
+  },
+  "serviceBadges": [
+    { "icon": "🚚", "heading": "Free Shipping",     "body": "On all orders above ₹10,000" },
+    { "icon": "🔒", "heading": "Secure Payment",   "body": "256-bit encrypted transactions" },
+    { "icon": "↩️", "heading": "Easy Returns",      "body": "30-day no-questions returns" },
+    { "icon": "🎧", "heading": "24/7 Support",      "body": "Chat, call or email us anytime" }
+  ]
+}

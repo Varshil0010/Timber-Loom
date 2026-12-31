@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "image": "/images/blogs/blog-1.jpg",
+    "imageAlt": "Warm living room styled with neutral tones",
+    "category": "Interior Tips",
+    "date": "2025-01-10",
+    "title": "10 Ways to Style a Small Living Room",
+    "excerpt": "Limited square footage doesn't mean limited style. We show you how to pick the right sofa size, create zones, and use mirrors to open up any space.",
+    "href": "#"
+  },
+  {
+    "id": 2,
+    "image": "/images/blogs/blog-2.jpg",
+    "imageAlt": "Dining table set for a family gathering",
+    "category": "Buying Guide",
+    "date": "2025-01-24",
+    "title": "How to Choose the Perfect Dining Table",
+    "excerpt": "Round, rectangular or extendable? Solid wood or veneer? Our buying guide walks you through every decision so you find the table that fits your life.",
+    "href": "#"
+  },
+  {
+    "id": 3,
+    "image": "/images/blogs/blog-3.jpg",
+    "imageAlt": "Calm bedroom with layered textiles",
+    "category": "Sleep & Wellness",
+    "date": "2025-02-05",
+    "title": "Building a Sleep Sanctuary on Any Budget",
+    "excerpt": "The right mattress, blackout curtains and a few well-chosen pieces can turn your bedroom into the restful retreat you deserve.",
+    "href": "#"
+  }
+]

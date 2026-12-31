@@ -1,0 +1,52 @@
+{
+  "seasonalSale": {
+    "eyebrow": "Festive Edit",
+    "headline": "Seasonal Sale — Up to 30% Off Sitewide",
+    "subCopy": "Limited-time savings across living, dining and bedroom collections. Free shipping on every order.",
+    "cta": "Shop the Sale",
+    "ctaHref": "/sale"
+  },
+  "collectionBanner": {
+    "image": "/images/banner/everyday-living.jpg",
+    "imageAlt": "Styled lounge corner with layered textures",
+    "eyebrow": "New Collection",
+    "headline": "The Everyday Living Collection",
+    "subCopy": "Pieces designed to be lived on, not just looked at — crafted from solid timber and natural fibres.",
+    "cta": "Explore the Collection",
+    "ctaHref": "#"
+  },
+  "setBanners": [
+    {
+      "id": 1,
+      "name": "Living Room Sets",
+      "cta": "Shop Living",
+      "href": "#",
+      "image": "/images/sets/living-room.jpg",
+      "imageAlt": "Complete living room set with sofa and tables"
+    },
+    {
+      "id": 2,
+      "name": "Bedroom Sets",
+      "cta": "Shop Bedroom",
+      "href": "#",
+      "image": "/images/sets/bedroom.jpg",
+      "imageAlt": "Complete bedroom set with bed and nightstands"
+    },
+    {
+      "id": 3,
+      "name": "Dining Sets",
+      "cta": "Shop Dining",
+      "href": "#",
+      "image": "/images/sets/dining.jpg",
+      "imageAlt": "Complete dining set with table and chairs"
+    },
+    {
+      "id": 4,
+      "name": "Office Sets",
+      "cta": "Shop Office",
+      "href": "#",
+      "image": "/images/sets/office.jpg",
+      "imageAlt": "Complete office set with desk and chair"
+    }
+  ]
+}

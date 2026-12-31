@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Living Room",
+    "href": "/collections/living-room",
+    "image": "/images/banner/everyday-living.jpg",
+    "imageAlt": "Warm living room with a sofa and coffee table"
+  },
+  {
+    "name": "Bedroom",
+    "href": "/collections/bedroom",
+    "image": "/images/categories/bedroom.jpg",
+    "imageAlt": "Bedroom furniture tile"
+  },
+  {
+    "name": "Dining & Kitchen",
+    "href": "/collections/dining-kitchen",
+    "image": "/images/products/dining-tables-v2.jpg",
+    "imageAlt": "Dining table and chairs in a warm interior"
+  },
+  {
+    "name": "Office",
+    "href": "/collections/office",
+    "image": "/images/products/office-storage-v2.jpg",
+    "imageAlt": "Home office desk and bookcase"
+  },
+  {
+    "name": "Outdoor",
+    "href": "/collections/outdoor",
+    "image": "/images/products/patio-sets-v2.jpg",
+    "imageAlt": "Outdoor patio seating on a timber deck"
+  },
+  {
+    "name": "Entryway",
+    "href": "/collections/entryway",
+    "image": "/images/products/entry-benches-v2.jpg",
+    "imageAlt": "Entryway bench beneath coat hooks"
+  },
+  {
+    "name": "Decor",
+    "href": "/collections/decor",
+    "image": "/images/categories/decor.jpg",
+    "imageAlt": "Home dÃ©cor tile"
+  },
+  {
+    "name": "Mirrors",
+    "href": "/collections/mirrors",
+    "image": "/images/products/wall-mirrors-v2.jpg",
+    "imageAlt": "Decorative wall mirror"
+  },
+  {
+    "name": "Lighting",
+    "href": "/collections/lighting",
+    "image": "/images/categories/lighting.jpg",
+    "imageAlt": "Lighting tile"
+  },
+  {
+    "name": "New Launch",
+    "href": "/collections/new-launch",
+    "image": "/images/products/coffee-tables-v2.jpg",
+    "imageAlt": "Coffee table in a curated living room"
+  },
+  {
+    "name": "Sofas",
+    "href": "/collections/sofas",
+    "image": "/images/categories/sofas.jpg",
+    "imageAlt": "Sofas and sectionals tile"
+  },
+  {
+    "name": "Sale",
+    "href": "/sale",
+    "image": "/images/products/dining-tables-v2.jpg",
+    "imageAlt": "Dining furniture selected for the sale"
+  }
+]
